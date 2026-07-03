@@ -7,6 +7,12 @@
       "slug": "dashboard",
       "submenu": [
         {
+          "url": "/dashboard",
+          "name": "Visão Geral",
+          "slug": "dashboard-analytics",
+          "permission": "admin"
+        },
+        {
           "url": "/users/list",
           "name": "Lista de Usuários",
           "slug": "lista-usuario",
